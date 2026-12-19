@@ -1,4 +1,4 @@
-asgiref==3.13.0
+asgiref==3.14.0
 Django==5.2.16
 gunicorn==27.0.1
 pillow==12.3.0
